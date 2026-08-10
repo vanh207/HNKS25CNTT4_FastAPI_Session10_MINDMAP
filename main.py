@@ -13,11 +13,3 @@ register_exception_handlers(app)
 app.include_router(products_router)
 app.include_router(categories_router)
 
-@app.get("/")
-def root():
-    return {
-        "statusCode": 200,
-        "error": None,
-        "message": "API Quản lý bán hàng Livestream đang chạy",
-        "data": None
-    }
